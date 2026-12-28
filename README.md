@@ -24,9 +24,9 @@
 | Project | What It Does | Stack | Stars |
 |---|---|---|---|
 | **[OpenResearch-AI](https://github.com/Nareshkumar2583/OpenResearch-AI)** | Zero-config local-first multi-agent research workspace with live SSE progress, citation checking, and BibTeX/CSV export | Python, FastAPI, LangGraph, SQLite, Ollama | ⭐ |
-| **[Enterprise-User-Management-System-with-AI-Analytics](https://github.com/Nareshkumar2583/Enterprise-User-Management-System-with-AI-Analytics)** | Centralized user management platform with AI-powered administrative analytics | JavaScript | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Enterprise-User-Management-System-with-AI-Analytics?style=flat-square) |
+| **[Enterprise-User-Management-System-with-AI-Analytics](https://github.com/Nareshkumar2583/Enterprise-User-Management-System-with-AI-Analytics)** | Centralized user management platform with AI-powered administrative analytics | Spring Boot, React, MongoDB | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Enterprise-User-Management-System-with-AI-Analytics?style=flat-square) |
 | **[Alzheimer-s](https://github.com/Nareshkumar2583/Alzheimer-s)** | ML framework quantifying neurocognitive decline via gamified diagnostics & telemetry | JavaScript, ML | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Alzheimer-s?style=flat-square) |
-| **[Supply_chain_dashboard](https://github.com/Nareshkumar2583/Supply_chain_dashboard)** | Interactive supply-chain analytics and operations dashboard | JavaScript | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Supply_chain_dashboard?style=flat-square) |
+| **[Supply_chain_dashboard](https://github.com/Nareshkumar2583/Supply_chain_dashboard)** | Interactive supply-chain analytics and operations dashboard | Spring Boot, React, MySQL | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Supply_chain_dashboard?style=flat-square) |
 | **[MineGuard](https://github.com/Nareshkumar2583/MineGuard)** | Safety & monitoring analytics built in Python | Python | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/MineGuard?style=flat-square) |
 
 ---
@@ -39,6 +39,8 @@
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
