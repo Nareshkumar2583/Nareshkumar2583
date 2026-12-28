@@ -51,8 +51,15 @@
 ### GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nareshkumar2583&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nareshkumar2583&layout=compact&theme=tokyonight&hide_border=true" />
+
+[![Total Stars](https://img.shields.io/badge/Total%20Stars-124%2B-145c50?style=for-the-badge&logo=github)](https://github.com/Nareshkumar2583?tab=repositories)
+[![Public Repos](https://img.shields.io/badge/Public%20Repos-25-145c50?style=for-the-badge&logo=git)](https://github.com/Nareshkumar2583?tab=repositories)
+[![Top Languages](https://img.shields.io/badge/Top%20Languages-Python%20%C2%B7%20JS%20%C2%B7%20Java-145c50?style=for-the-badge)](https://github.com/Nareshkumar2583?tab=repositories)
+
+<br />
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=Nareshkumar2583&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
 </div>
 
 <div align="center">
