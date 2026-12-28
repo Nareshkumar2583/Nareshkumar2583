@@ -1,0 +1,59 @@
+<div align="center">
+
+# Hi, I'm Naresh Kumar 👋
+
+**AI & Full-Stack Builder · Local-First Multi-Agent Systems · Supply-Chain & Applied ML**
+
+[![GitHub followers](https://img.shields.io/github/followers/Nareshkumar2583?style=for-the-badge&color=145c50)](https://github.com/Nareshkumar2583?tab=followers)
+[![Profile Views](https://komarev.com/ghpvc/?username=Nareshkumar2583&style=for-the-badge&color=145c50)](https://github.com/Nareshkumar2583)
+
+</div>
+
+---
+
+### About Me
+
+- Building **local-first AI tools**, **multi-agent workflows**, and **full-stack analytics platforms**
+- Focused on practical, zero-config software using **Python, FastAPI, LangGraph, Ollama, SQLite, and JavaScript**
+- Passionate about **agri-supply-chain intelligence**, **applied machine learning**, and **open-source developer tools**
+
+---
+
+### Featured Open-Source Projects
+
+| Project | What It Does | Stack | Stars |
+|---|---|---|---|
+| **[OpenResearch-AI](https://github.com/Nareshkumar2583/OpenResearch-AI)** | Zero-config local-first multi-agent research workspace with live SSE progress, citation checking, and BibTeX/CSV export | Python, FastAPI, LangGraph, SQLite, Ollama | ⭐ |
+| **[Enterprise-User-Management-System-with-AI-Analytics](https://github.com/Nareshkumar2583/Enterprise-User-Management-System-with-AI-Analytics)** | Centralized user management platform with AI-powered administrative analytics | JavaScript | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Enterprise-User-Management-System-with-AI-Analytics?style=flat-square) |
+| **[Alzheimer-s](https://github.com/Nareshkumar2583/Alzheimer-s)** | ML framework quantifying neurocognitive decline via gamified diagnostics & telemetry | JavaScript, ML | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Alzheimer-s?style=flat-square) |
+| **[Supply_chain_dashboard](https://github.com/Nareshkumar2583/Supply_chain_dashboard)** | Interactive supply-chain analytics and operations dashboard | JavaScript | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/Supply_chain_dashboard?style=flat-square) |
+| **[MineGuard](https://github.com/Nareshkumar2583/MineGuard)** | Safety & monitoring analytics built in Python | Python | ![Stars](https://img.shields.io/github/stars/Nareshkumar2583/MineGuard?style=flat-square) |
+
+---
+
+### Tech Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+</p>
+
+---
+
+### GitHub Stats
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nareshkumar2583&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nareshkumar2583&layout=compact&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <br />
+  <sub>If you find my projects useful, consider giving a ⭐ to <a href="https://github.com/Nareshkumar2583/OpenResearch-AI">OpenResearch-AI</a>!</sub>
+</div>
